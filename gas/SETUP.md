@@ -12,7 +12,7 @@ Quản trị không dùng mật khẩu hardcode trên GitHub. Trước khi có G
 
 ## 3. Kho câu lệnh riêng
 Mặc định website đọc data/prompts.json trên GitHub, không gọi GAS của tác giả gốc. Có 12 mẫu mới độc lập. Tác giả gốc được dẫn liên kết riêng; dữ liệu của họ chưa được nhập.
-Muốn quản trị qua Sheets: tải data/prompts.csv, nhập dữ liệu vào tab Prompts (đúng cột, không lặp dòng tiêu đề). Chỉ nhập dữ liệu được quyền sử dụng. Mỗi id phải duy nhất; trạng thái BẬT mới xuất hiện; ẨN để ngừng công khai. Bật useSheetLibrary: true trong config.js khi đã kiểm tra Prompts. Nếu GAS lỗi, trang báo lỗi và dùng kho JSON dự phòng. Dữ liệu ẩn hoặc xóa trên Sheets không tự thay đổi JSON dự phòng: cập nhật JSON đồng bộ hoặc loại bỏ mẫu không còn muốn công khai trước khi xuất bản.
+Muốn quản trị qua Sheets: tải data/prompts.csv, nhập dữ liệu vào tab Prompts (đúng cột, không lặp dòng tiêu đề). Chỉ nhập dữ liệu được quyền sử dụng. Mỗi id phải duy nhất; trạng thái BẬT mới xuất hiện; ẨN để ngừng công khai. Bật useSheetLibrary: true trong config.js khi đã kiểm tra Prompts. Nếu GAS lỗi khi đã bật kho Sheets, trang báo lỗi thay vì tự tải lại JSON, để tránh hiển thị câu lệnh đã ẩn. JSON trong repository công khai vẫn có thể được đọc trực tiếp; hãy loại bỏ nội dung không còn muốn công khai khỏi JSON (và lưu ý lịch sử Git) trước khi xuất bản.
 Không đưa thông tin mật, dữ liệu cá nhân hoặc nội dung nội bộ vào JSON hoặc các hàng BẬT. Mọi nội dung JSON trên repository công khai đều đọc được, kể cả hàng ẨN.
 
 ## 4. Đọc thống kê
