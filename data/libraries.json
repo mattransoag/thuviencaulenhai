@@ -14,5 +14,33 @@
     "icon": "★",
     "source": "https://vukhanh121.github.io/100-CAU-LENH-AI-CCB/#training",
     "note": "Kho độc lập; nguồn tham khảo 100 mẫu của Vũ Duy Khánh mở riêng."
+  },
+  {
+    "id": "phunu",
+    "name": "Hội Liên hiệp Phụ nữ",
+    "file": "data/phunu.json",
+    "prefix": "PN-",
+    "icon": "🌷"
+  },
+  {
+    "id": "nongdan",
+    "name": "Hội Nông dân",
+    "file": "data/nongdan.json",
+    "prefix": "ND-",
+    "icon": "🌾"
+  },
+  {
+    "id": "doan",
+    "name": "Đoàn Thanh niên",
+    "file": "data/doan.json",
+    "prefix": "TN-",
+    "icon": "🌱"
+  },
+  {
+    "id": "congdoan",
+    "name": "Công đoàn",
+    "file": "data/congdoan.json",
+    "prefix": "CD-",
+    "icon": "⚙️"
   }
 ]
