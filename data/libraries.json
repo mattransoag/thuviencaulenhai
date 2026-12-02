@@ -1,0 +1,18 @@
+[
+  {
+    "id": "mttq",
+    "name": "Mặt trận Tổ quốc",
+    "file": "data/prompts.json",
+    "prefix": "AG-",
+    "icon": "🤝"
+  },
+  {
+    "id": "ccb",
+    "name": "Hội Cựu chiến binh",
+    "file": "data/ccb.json",
+    "prefix": "CCB-",
+    "icon": "★",
+    "source": "https://vukhanh121.github.io/100-CAU-LENH-AI-CCB/#training",
+    "note": "Kho độc lập; nguồn tham khảo 100 mẫu của Vũ Duy Khánh mở riêng."
+  }
+]
